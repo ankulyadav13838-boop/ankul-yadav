@@ -1,5 +1,5 @@
 #
-xpenses = []   # list of expenses in dictionary form
+expenses = []   # list of expenses in dictionary form
 print("Welcome to Expense Tracker :")
 
 while True:
